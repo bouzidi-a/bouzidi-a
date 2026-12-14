@@ -37,6 +37,7 @@ I enjoy turning ideas into practical software, exploring emerging technologies, 
 - [LinkedIn](https://www.linkedin.com/in/abdou-bouzidi-397369340/)
 - [GitHub](https://github.com/bouzidi-a)
 - Email: a.bouzidi@esi-sba.dz
+- Portfolio:(https://abdou-bouzidi.vercel.app/en)
 
 ---
 
